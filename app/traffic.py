@@ -147,8 +147,8 @@ def print_incidents(incidents_data):
 
 if __name__ == "__main__":
     # Accra bounding box
-    SW_LAT, SW_LON = 5.50, -0.30
-    NE_LAT, NE_LON = 5.70, -0.05
+    SW_LAT, SW_LON = 5.40, -0.40
+    NE_LAT, NE_LON = 5.80,  0.10
     
     # Accra center coordinates
     ACCRA_CENTER_LAT = 5.6037
